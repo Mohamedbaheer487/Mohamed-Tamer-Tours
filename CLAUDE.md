@@ -15,3 +15,8 @@
 - Prefer Server Components; add `"use client"` only where interactivity is needed.
 - No new dependencies, external services, databases or hosting without the owner's approval.
 - Before pushing: `npm run check` (lint + typecheck + build) must pass.
+
+# Working with the owner
+
+- Keep replies short: only the main points the owner needs to know.
+- Be token-efficient: avoid unnecessary reads, searches and long explanations.
