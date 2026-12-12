@@ -8,6 +8,7 @@ import { siteConfig } from "@/config/site";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Concierge } from "@/components/layout/Concierge";
+import { MobileCta } from "@/components/layout/MobileCta";
 import { BusinessJsonLd } from "@/components/seo/JsonLd";
 import "../globals.css";
 
@@ -50,6 +51,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
           <Header />
           <main id="main" className="flex-1">{children}</main>
           <Footer />
+          <MobileCta />
           <Concierge />
         </NextIntlClientProvider>
         <BusinessJsonLd locale={locale} />

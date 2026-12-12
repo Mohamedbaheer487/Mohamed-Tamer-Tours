@@ -38,9 +38,9 @@ export function Header() {
       )}
     >
       <div className="container-page flex h-[var(--header-h)] items-center justify-between gap-4">
-        <Link href="/" className="group flex flex-col leading-none" aria-label={tm("siteName")}>
-          <span className="font-serif text-[1.35rem] tracking-[0.18em] uppercase">Mohamed Tamer</span>
-          <span className={cn("mt-1 text-[0.55rem] tracking-[0.32em] uppercase", overHero ? "text-gold-soft" : "text-bronze")}>{tm("tagline")}</span>
+        <Link href="/" className="group flex min-w-0 flex-col leading-none" aria-label={tm("siteName")}>
+          <span className="whitespace-nowrap font-serif text-[1.05rem] tracking-[0.12em] uppercase sm:text-[1.35rem] sm:tracking-[0.18em]">Mohamed Tamer</span>
+          <span className={cn("mt-1 hidden text-[0.55rem] tracking-[0.32em] uppercase sm:block", overHero ? "text-gold-soft" : "text-bronze")}>{tm("tagline")}</span>
         </Link>
 
         <nav aria-label="Main" className="hidden lg:block">
@@ -61,7 +61,7 @@ export function Header() {
           </ul>
         </nav>
 
-        <div className="flex items-center gap-1 sm:gap-3">
+        <div className="flex shrink-0 items-center gap-1 sm:gap-3">
           <LanguageSwitcher tone={overHero ? "light" : "dark"} />
           <Link href="/plan" className={cn("btn hidden min-h-10 px-5 sm:inline-flex", overHero ? "btn-gold" : "btn-primary")}>
             {t("plan")}

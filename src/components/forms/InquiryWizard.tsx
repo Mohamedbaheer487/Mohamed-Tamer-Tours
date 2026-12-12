@@ -56,7 +56,13 @@ export function InquiryWizard({ initialPackage, initialTravelers }: { initialPac
     const fields = new Set(STEP_FIELDS.slice(0, upTo + 1).flat());
     const errs: Record<string, string> = {};
     if (!res.success) for (const i of res.error.issues) { const k = String(i.path[0]); if (fields.has(k as keyof Form)) errs[k] ??= i.message === "Required" || i.code === "invalid_type" || i.code === "too_small" ? (k === "travelers" ? "travelers" : k === "consent" ? "consent" : "required") : i.message; }
-    if (f.dateFrom && f.dateFrom < today && fields.has("dateFrom")) errs.dateFrom = "datePast";
+    // Cross-field rules run per step (the schema's superRefine only runs once every field is valid).
+    if (fields.has("dateFrom")) {
+      if (!f.datesFlexible && !f.dateFrom) errs.dateFrom = "dates";
+      else if (f.dateFrom && f.dateFrom < today) errs.dateFrom = "datePast";
+      if (f.dateFrom && f.dateTo && f.dateTo < f.dateFrom) errs.dateTo = "dateOrder";
+    }
+    if (fields.has("phone") && f.contactMethod === "whatsapp" && !f.phone) errs.phone ??= "phone";
     setErrors(errs);
     return Object.keys(errs).length === 0;
   }
@@ -105,7 +111,7 @@ export function InquiryWizard({ initialPackage, initialTravelers }: { initialPac
           {(t.raw("steps") as string[]).map((s, i) => (
             <li key={s} className="min-w-0">
               <span className={cn("block h-0.5 transition-colors duration-700", i <= step ? "bg-gold" : "bg-sand")} />
-              <span className={cn("mt-2 block truncate text-[0.65rem] tracking-[0.14em] uppercase [html[lang=ar]_&]:tracking-normal [html[lang=ar]_&]:text-xs", i === step ? "text-ink" : "text-stone")}>{s}</span>
+              <span className={cn("mt-2 block truncate text-[0.65rem] tracking-[0.14em] uppercase [html[lang=ar]_&]:tracking-normal [html[lang=ar]_&]:text-xs", i === step ? "text-ink" : "hidden text-stone sm:block")}>{s}</span>
             </li>
           ))}
         </ol>

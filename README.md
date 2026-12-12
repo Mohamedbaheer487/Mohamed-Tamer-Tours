@@ -1,6 +1,9 @@
-# Personal Website
+# Mohamed Tamer — Private Luxury Journeys in Egypt
 
-Built with [Next.js](https://nextjs.org) (App Router), TypeScript and Tailwind CSS.
+Multilingual website (EN, FR, DE, ES, IT, PL, PT, AR) with 3D scenes, an inquiry wizard and a private CRM.
+Built with Next.js (App Router), TypeScript, Tailwind CSS, next-intl, React Three Fiber and Supabase.
+
+Going live: see [docs/SETUP.md](docs/SETUP.md).
 
 ## Requirements
 
@@ -24,13 +27,18 @@ npm run dev                  # http://localhost:3000
 | `npm run start`     | Run the production build              |
 | `npm run lint`      | Lint the code with ESLint             |
 | `npm run typecheck` | Check TypeScript types                |
-| `npm run check`     | Lint, typecheck and build in one step |
+| `npm run check:i18n` | Verify all languages have every text  |
+| `npm run check`     | i18n, lint, typecheck and build       |
 
 ## Project structure
 
 ```
+messages/              Translations, one JSON file per language
+supabase/migrations/   Database schema + security rules
 src/
-  app/                 Routes, layouts, metadata (one folder per page)
+  app/[locale]/        Public pages (one folder per page)
+  app/admin/           Private CRM (login, inquiries, export)
+  content/             Itinerary, places, photo credits
   components/
     ui/                Reusable primitives (buttons, cards…)
     layout/            Header, footer, navigation

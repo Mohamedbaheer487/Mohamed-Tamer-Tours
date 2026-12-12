@@ -1,712 +1,428 @@
 {
   "meta": {
-    "siteName": "Mohamed Tamer — Private Luxury Journeys in Egypt",
+    "siteName": "Mohamed Tamer — Viagens privadas de luxo no Egito",
     "brand": "Mohamed Tamer",
-    "tagline": "Private Luxury Journeys in Egypt",
-    "home": {
-      "title": "Private Cairo & Giza Tours — Three-Day Luxury Journey",
-      "description": "A private three-day journey through Giza, Cairo and Saqqara with hotel pickup, private transport, listed admissions and a sunset felucca dinner on the Nile. From €380 per person."
-    },
-    "experience": {
-      "title": "The Three-Day Experience — Giza, Cairo & Saqqara",
-      "description": "Explore the private three-day Cairo and Giza journey: the Great Pyramids, Grand Egyptian Museum, Historic Cairo, Saqqara, Memphis and the Nile at sunset."
-    },
-    "itinerary": {
-      "title": "Detailed Itinerary — Private Cairo & Giza Tour",
-      "description": "Hour-by-hour schedule of the private three-day Cairo and Giza experience, with included, optional and meals-upgrade moments clearly marked."
-    },
-    "packages": {
-      "title": "Packages & Pricing — €380 or €465 per Person",
-      "description": "Two clear private packages: the Standard Private Experience at €380 per person, or with the Meals Upgrade at €465 per person. Based on two travelers."
-    },
-    "about": {
-      "title": "About Mohamed Tamer — Private Journeys from Cairo",
-      "description": "Mohamed Tamer personally coordinates private journeys through Cairo and Giza, from the first message to the final evening on the Nile."
-    },
-    "gallery": {
-      "title": "Gallery — Giza, Cairo, Saqqara & the Nile",
-      "description": "Photographs of the places visited on the private three-day journey: the Pyramids, the Sphinx, the Citadel, Coptic Cairo, Saqqara, Memphis and the Nile."
-    },
-    "faq": {
-      "title": "Frequently Asked Questions — Private Egypt Tours",
-      "description": "Answers about prices, inclusions, privacy, group size, dietary needs, the Khufu interior ticket and how bookings are confirmed."
-    },
-    "plan": {
-      "title": "Plan Your Private Trip — Request Your Journey",
-      "description": "Share your dates and preferences. Mohamed replies personally to confirm availability, arrangements and payment instructions."
-    },
-    "privacy": {
-      "title": "Privacy Policy",
-      "description": "How Mohamed Tamer collects, uses and protects the information you share through the inquiry form."
-    },
-    "terms": {
-      "title": "Terms and Conditions",
-      "description": "Terms that apply to inquiries and private journeys arranged by Mohamed Tamer."
-    },
-    "cancellation": {
-      "title": "Cancellation and Refund Policy",
-      "description": "How cancellations, changes and refunds are handled for private journeys arranged by Mohamed Tamer."
-    },
-    "keywords": "private Cairo tour, private Giza tour, Egypt private tour, Pyramids of Giza tour, Grand Egyptian Museum tour, Saqqara tour, felucca dinner Nile, luxury Egypt tour, three-day Cairo itinerary"
+    "tagline": "Viagens privadas de luxo no Egito",
+    "home": { "title": "Tours privados no Cairo e em Gizé — Três dias de exceção", "description": "Três dias privados em Gizé, no Cairo e em Sacará, com recolha no hotel, transporte privado, entradas nos locais indicados e jantar numa feluca ao pôr do sol no Nilo. A partir de 380 € por pessoa." },
+    "experience": { "title": "A experiência de três dias — Gizé, Cairo e Sacará", "description": "Descubra a viagem privada de três dias pelo Cairo e por Gizé: as grandes pirâmides, o Grande Museu Egípcio, o Cairo histórico, Sacará, Mênfis e o Nilo ao pôr do sol." },
+    "itinerary": { "title": "Itinerário detalhado — Tour privado no Cairo e em Gizé", "description": "O programa hora a hora dos três dias privados no Cairo e em Gizé, com os momentos incluídos, opcionais e do suplemento de refeições claramente assinalados." },
+    "packages": { "title": "Pacotes e preços — 380 € ou 465 € por pessoa", "description": "Dois pacotes privados claros: a Experiência privada padrão por 380 € por pessoa, ou com suplemento de refeições por 465 € por pessoa. Para dois viajantes." },
+    "about": { "title": "Sobre Mohamed Tamer — Viagens privadas a partir do Cairo", "description": "Mohamed Tamer coordena pessoalmente viagens privadas pelo Cairo e por Gizé, da primeira mensagem à última noite no Nilo." },
+    "gallery": { "title": "Galeria — Gizé, Cairo, Sacará e o Nilo", "description": "Fotografias dos locais visitados na viagem privada de três dias: as pirâmides, a Esfinge, o Cairo copta, Khan el-Khalili, Sacará, Mênfis e o Nilo." },
+    "faq": { "title": "Perguntas frequentes — Tours privados no Egito", "description": "Respostas sobre preços, serviços incluídos, privacidade, tamanho do grupo, restrições alimentares, o bilhete para o interior de Quéops e a confirmação de reservas." },
+    "plan": { "title": "Planeie a sua viagem privada — Pedido de viagem", "description": "Indique as suas datas e preferências. Mohamed responde pessoalmente para confirmar disponibilidade, organização e instruções de pagamento." },
+    "privacy": { "title": "Política de privacidade", "description": "Como Mohamed Tamer recolhe, utiliza e protege as informações enviadas através do formulário de pedido." },
+    "terms": { "title": "Termos e condições", "description": "Condições aplicáveis aos pedidos e às viagens privadas organizadas por Mohamed Tamer." },
+    "cancellation": { "title": "Política de cancelamento e reembolso", "description": "Como são tratados cancelamentos, alterações e reembolsos das viagens privadas organizadas por Mohamed Tamer." },
+    "keywords": "tour privado Cairo, tour privado Gizé, viagem privada Egito, pirâmides de Gizé, Grande Museu Egípcio, tour Sacará, jantar em feluca no Nilo, viagem de luxo Egito, itinerário Cairo três dias"
   },
   "nav": {
-    "home": "Home",
-    "experience": "The Experience",
-    "itinerary": "Itinerary",
-    "packages": "Packages",
-    "about": "About",
-    "gallery": "Gallery",
-    "faq": "FAQ",
-    "plan": "Plan Your Trip",
+    "home": "Início",
+    "experience": "A experiência",
+    "itinerary": "Itinerário",
+    "packages": "Pacotes",
+    "about": "Sobre",
+    "gallery": "Galeria",
+    "faq": "Perguntas",
+    "plan": "Planear viagem",
     "menu": "Menu",
-    "close": "Close",
-    "language": "Language",
-    "skip": "Skip to content"
+    "close": "Fechar",
+    "language": "Idioma",
+    "skip": "Ir para o conteúdo"
   },
   "common": {
-    "planCta": "Plan your private trip",
-    "exploreCta": "Explore the journey",
-    "whatsappCta": "Ask on WhatsApp",
-    "whatsappGreeting": "Hello Mohamed, I'd like to ask about the three-day Cairo & Giza experience.",
-    "perPerson": "per person",
-    "basedOnTwo": "Per person, based on two travelers booking together.",
-    "noHiddenFees": "No hidden fees. Final arrangements and payment instructions are confirmed in writing before your trip.",
-    "inquiryNotBooking": "Submitting an inquiry does not itself confirm a booking.",
-    "subjectToConditions": "Timings and access may change because of opening hours, ticket availability, weather, traffic and operational conditions. Your final schedule is confirmed before the trip.",
-    "day": "Day {n}",
-    "learnMore": "Discover more",
-    "viewAll": "View all",
-    "included": "Included",
-    "optional": "Optional · extra cost",
-    "upgrade": "Meals upgrade",
-    "rest": "Rest & comfort",
-    "transfer": "Private transfer",
-    "approx": "approx.",
-    "readMore": "Read more",
-    "showLess": "Show less",
-    "photoCredit": "Photo",
-    "back": "Back",
-    "next": "Continue",
-    "loading3d": "Preparing the plateau…",
-    "enable3d": "View in 3D",
-    "customQuote": "Larger group or different dates? Ask for a custom quote."
+    "planCta": "Planear a minha viagem privada",
+    "exploreCta": "Descobrir a viagem",
+    "whatsappCta": "Perguntar no WhatsApp",
+    "whatsappGreeting": "Olá Mohamed, gostaria de saber mais sobre a experiência de três dias no Cairo e em Gizé.",
+    "perPerson": "por pessoa",
+    "basedOnTwo": "Preço por pessoa, para dois viajantes que reservam em conjunto.",
+    "noHiddenFees": "Sem custos ocultos. A organização final e as instruções de pagamento são confirmadas por escrito antes da viagem.",
+    "inquiryNotBooking": "O envio de um pedido não confirma, por si só, uma reserva.",
+    "subjectToConditions": "Horários e acessos podem variar consoante os horários de abertura, a disponibilidade de bilhetes, o clima, o trânsito e as condições operacionais. O programa final é confirmado antes da viagem.",
+    "day": "Dia {n}",
+    "learnMore": "Saber mais",
+    "viewAll": "Ver tudo",
+    "included": "Incluído",
+    "optional": "Opcional · custo adicional",
+    "upgrade": "Suplemento de refeições",
+    "rest": "Descanso e conforto",
+    "transfer": "Transfer privado",
+    "approx": "aprox.",
+    "readMore": "Ler mais",
+    "showLess": "Mostrar menos",
+    "photoCredit": "Foto",
+    "back": "Voltar",
+    "next": "Continuar",
+    "loading3d": "A preparar o planalto…",
+    "enable3d": "Ver em 3D",
+    "customQuote": "Grupo maior ou outras datas? Peça um orçamento personalizado."
   },
   "home": {
-    "eyebrow": "Mohamed Tamer · Private Journeys in Egypt",
-    "title": "Egypt, thoughtfully experienced.",
-    "subtitle": "Three private days through Giza, Cairo and Saqqara, paced around your comfort and ending with the Nile at sunset.",
-    "scroll": "Scroll to begin",
-    "heroFacts": [
-      "Private to your party",
-      "Hotel pickup each day",
-      "From €380 per person"
-    ],
-    "introEyebrow": "A private travel house",
-    "introTitle": "A more personal way to discover Egypt",
-    "introBody": "Mohamed Tamer designs unhurried, private journeys through Cairo and Giza. Every detail — from the moment you are collected at your hotel to the last light on the Nile — is planned so you can simply be present.",
+    "eyebrow": "Mohamed Tamer · Viagens privadas no Egito",
+    "title": "O Egito, vivido com atenção.",
+    "subtitle": "Três dias privados entre Gizé, o Cairo e Sacará, ao ritmo do seu conforto e terminando com o Nilo ao pôr do sol.",
+    "scroll": "Deslize para começar",
+    "heroFacts": ["Exclusivo para o seu grupo", "Recolha diária no hotel", "A partir de 380 € por pessoa"],
+    "introEyebrow": "Uma casa de viagens privada",
+    "introTitle": "Uma forma mais pessoal de descobrir o Egito",
+    "introBody": "Mohamed Tamer cria viagens privadas e sem pressa pelo Cairo e por Gizé. Cada detalhe — desde a recolha no hotel até à última luz sobre o Nilo — é pensado para que possa simplesmente viver o momento.",
     "pillars": [
-      {
-        "title": "Private, never shared",
-        "body": "Your vehicle, timings and coordination belong to your party alone. You are never combined with other travelers."
-      },
-      {
-        "title": "Arranged in advance",
-        "body": "Tickets, bookings and timings are coordinated before you arrive, so each day runs quietly in the background."
-      },
-      {
-        "title": "Clear from the start",
-        "body": "Two transparent prices, written confirmation and no hidden fees. You always know what is included."
-      }
+      { "title": "Privado, nunca partilhado", "body": "O veículo, os horários e a coordenação pertencem apenas ao seu grupo. Nunca viajará com outros passageiros." },
+      { "title": "Organizado com antecedência", "body": "Bilhetes, reservas e horários são coordenados antes da sua chegada, para que cada dia decorra com serenidade." },
+      { "title": "Claro desde o início", "body": "Dois preços transparentes, confirmação por escrito e nenhum custo oculto. Sabe sempre o que está incluído." }
     ],
-    "journeyEyebrow": "The flagship journey",
-    "journeyTitle": "Cairo & Giza in three days",
-    "journeyBody": "Pyramids, royal treasures, ancient faiths, lantern-lit bazaars and a felucca at golden hour — one carefully paced private itinerary.",
-    "mapEyebrow": "Where you will be",
-    "mapTitle": "Eleven places, one city, three days",
-    "mapBody": "Every stop of the journey, placed at its real location across Giza, Cairo and Saqqara. Select a place to see when you will be there.",
-    "comfortEyebrow": "Comfort, arranged",
-    "comfortTitle": "Private transportation & thoughtful planning",
-    "comfortBody": "A modern, air-conditioned private vehicle collects you from your hotel and stays with the itinerary. Tickets, bookings and timings are coordinated in advance, so the only thing to decide is where to look next.",
-    "stepsEyebrow": "How it works",
-    "stepsTitle": "Three simple steps",
+    "journeyEyebrow": "A viagem de referência",
+    "journeyTitle": "Cairo e Gizé em três dias",
+    "journeyBody": "Pirâmides, tesouros reais, fés antigas, bazares iluminados por lanternas e uma feluca à hora dourada — um único itinerário privado, com o ritmo certo.",
+    "mapEyebrow": "Onde vai estar",
+    "mapTitle": "Onze lugares, uma cidade, três dias",
+    "mapBody": "Cada paragem da viagem na sua localização real, entre Gizé, o Cairo e Sacará. Selecione um lugar para ver quando lá estará.",
+    "comfortEyebrow": "O conforto, organizado",
+    "comfortTitle": "Transporte privado e planeamento cuidado",
+    "comfortBody": "Um veículo privado moderno e climatizado recolhe-o no hotel e acompanha todo o itinerário. Bilhetes, reservas e horários são coordenados com antecedência: só tem de decidir para onde olhar a seguir.",
+    "stepsEyebrow": "Como funciona",
+    "stepsTitle": "Três passos simples",
     "steps": [
-      {
-        "title": "Choose your experience",
-        "body": "Review the itinerary and select the standard package or the meals upgrade."
-      },
-      {
-        "title": "Share your details",
-        "body": "Send your travel dates, group size, accommodation and preferences."
-      },
-      {
-        "title": "Receive your confirmation",
-        "body": "We review your request and confirm availability, final arrangements and payment instructions."
-      }
+      { "title": "Escolha a sua experiência", "body": "Consulte o itinerário e escolha o pacote padrão ou o suplemento de refeições." },
+      { "title": "Partilhe os seus dados", "body": "Envie as datas, o número de pessoas, o alojamento e as suas preferências." },
+      { "title": "Receba a confirmação", "body": "Analisamos o pedido e confirmamos disponibilidade, organização final e instruções de pagamento." }
     ],
-    "galleryEyebrow": "Gallery",
-    "galleryTitle": "Egypt, in detail",
-    "faqEyebrow": "Questions",
-    "faqTitle": "Before you travel",
-    "ctaEyebrow": "Begin",
-    "ctaTitle": "Let us plan your private journey",
-    "ctaBody": "Share your dates and preferences. Mohamed replies personally to confirm availability and arrangements."
+    "galleryEyebrow": "Galeria",
+    "galleryTitle": "O Egito, em detalhe",
+    "faqEyebrow": "Perguntas",
+    "faqTitle": "Antes de viajar",
+    "ctaEyebrow": "Começar",
+    "ctaTitle": "Vamos planear a sua viagem privada",
+    "ctaBody": "Indique as suas datas e preferências. Mohamed responde pessoalmente para confirmar disponibilidade e organização."
   },
   "days": {
-    "d1": {
-      "label": "Day I",
-      "theme": "The Ancient World",
-      "title": "Giza & the Grand Egyptian Museum",
-      "summary": "Begin at the Giza Plateau before the heat and crowds, then spend the afternoon among Tutankhamun's treasures."
-    },
-    "d2": {
-      "label": "Day II",
-      "theme": "The Soul of Cairo",
-      "title": "Historic Cairo & Khan el-Khalili",
-      "summary": "From the Citadel's domes to the Royal Mummies and the lantern-lit lanes of Al-Muizz Street."
-    },
-    "d3": {
-      "label": "Day III",
-      "theme": "The First Pyramid & the Nile",
-      "title": "Saqqara, Memphis & the Nile at sunset",
-      "summary": "The world's oldest large stone pyramid, the colossus of Ramses II, and a felucca at golden hour."
-    }
+    "d1": { "label": "Dia I", "theme": "O mundo antigo", "title": "Gizé e o Grande Museu Egípcio", "summary": "Comece no planalto de Gizé antes do calor e das multidões e passe a tarde entre os tesouros de Tutancámon." },
+    "d2": { "label": "Dia II", "theme": "A alma do Cairo", "title": "Cairo histórico e Khan el-Khalili", "summary": "Das cúpulas da Cidadela às múmias reais e às vielas iluminadas por lanternas da rua al-Muizz." },
+    "d3": { "label": "Dia III", "theme": "A primeira pirâmide e o Nilo", "title": "Sacará, Mênfis e o Nilo ao pôr do sol", "summary": "A mais antiga grande pirâmide de pedra do mundo, o colosso de Ramsés II e uma feluca à hora dourada." }
   },
   "stops": {
-    "pickup1": {
-      "title": "Private hotel pickup",
-      "body": "An early start to stay ahead of the heat and the crowds."
-    },
-    "giza": {
-      "title": "Giza Plateau & the Great Pyramids",
-      "body": "The panoramic viewpoint, the Great Pyramid, Khafre and Menkaure.",
-      "details": "Your driver brings you onto the plateau early, when the light is soft and the paths are quieter. Time is set aside for the panoramic viewpoint, where all three pyramids line up against the desert."
-    },
-    "sphinx": {
-      "title": "Great Sphinx & Valley Temple",
-      "body": "The classic photograph, and the granite halls beside it.",
-      "details": "Walk through Khafre's Valley Temple, built of massive granite blocks, and out onto the terrace facing the Great Sphinx."
-    },
-    "khufu": {
-      "title": "Optional: inside the Pyramid of Khufu",
-      "body": "Subject to ticket availability and an additional cost.",
-      "details": "The passages inside are narrow, steep and warm. The interior ticket is not included in either package and is purchased separately, only if you wish."
-    },
-    "brunch1": {
-      "title": "Brunch & air-conditioned break",
-      "body": "A rest near the plateau before the museum."
-    },
-    "gem": {
-      "title": "Grand Egyptian Museum",
-      "body": "Around 3.5–4 hours: the Tutankhamun Galleries, the Grand Staircase and Khufu's Boats Museum.",
-      "details": "The museum's afternoon is unhurried: the Grand Staircase lined with royal statues, the complete Tutankhamun collection and the reconstructed solar boat of Khufu. A museum audio guide is included."
-    },
-    "dinner1": {
-      "title": "Dinner, then return to your hotel",
-      "body": "Dinner as specified in your selected package and final itinerary."
-    },
-    "citadel": {
-      "title": "Citadel of Saladin & Mosque of Muhammad Ali",
-      "body": "Cairo's historic fortress and its iconic alabaster mosque.",
-      "details": "From the Citadel walls, the city opens out below you. Inside the Mosque of Muhammad Ali, the domes and hanging lamps are the defining image of Islamic Cairo's skyline."
-    },
-    "coptic": {
-      "title": "Coptic Cairo",
-      "body": "The Hanging Church and the old churches of historic Coptic Cairo.",
-      "details": "A quiet quarter of narrow lanes, where some of Egypt's oldest churches stand within the walls of the Roman fortress of Babylon."
-    },
-    "nmec": {
-      "title": "National Museum of Egyptian Civilization",
-      "body": "Including the Royal Mummies Hall, where available.",
-      "details": "The Royal Mummies Hall presents the kings and queens of ancient Egypt in a calm, dimly lit setting — a powerful counterpoint to the monuments of Day I."
-    },
-    "brunch2": {
-      "title": "Brunch & air-conditioned break",
-      "body": "A short, restful pause."
-    },
-    "khan": {
-      "title": "Khan el-Khalili & Al-Muizz Street",
-      "body": "Shopping, souvenirs and old streets lit up at golden hour.",
-      "details": "Wander the historic bazaar and continue along Al-Muizz Street, lined with medieval mosques, madrasas and fountains, as the lamps come on."
-    },
-    "evening2": {
-      "title": "Evening dining or entertainment",
-      "body": "Subject to the confirmed schedule, then back to your hotel."
-    },
-    "transfer3": {
-      "title": "Private transfer to Saqqara",
-      "body": "Leave early, before the roads fill up."
-    },
-    "saqqara": {
-      "title": "Step Pyramid of Djoser & Saqqara tombs",
-      "body": "The world's oldest large stone pyramid and selected accessible tombs.",
-      "details": "Djoser's Step Pyramid marks the moment Egypt began to build in stone. Nearby, selected tombs keep their painted reliefs of daily life, offerings and the Nile."
-    },
-    "memphis": {
-      "title": "Memphis archaeological site & museum",
-      "body": "See the giant statue of Ramses II.",
-      "details": "Memphis was the first capital of unified Egypt. Today its open-air museum shelters the colossal limestone statue of Ramses II, lying in its own hall, and the alabaster sphinx."
-    },
-    "brunch3": {
-      "title": "Brunch & air-conditioned break",
-      "body": "A quick brunch near Saqqara."
-    },
-    "hotel3": {
-      "title": "Time to relax at your hotel",
-      "body": "Rest and get ready for the evening."
-    },
-    "felucca": {
-      "title": "Sunset felucca dinner on the Nile",
-      "body": "A traditional felucca arranged around sunset when conditions permit, with dinner included.",
-      "details": "A wooden sailing boat, the river and the city lights coming on along both banks. The Day III felucca dinner is included in both packages."
-    }
+    "pickup1": { "title": "Recolha privada no hotel", "body": "Partida cedo para fugir ao calor e às multidões." },
+    "giza": { "title": "Planalto de Gizé e grandes pirâmides", "body": "O miradouro panorâmico, a Grande Pirâmide, Quéfren e Miquerinos.", "details": "O motorista leva-o ao planalto cedo, quando a luz é suave e os caminhos estão mais calmos. Há tempo para o miradouro panorâmico, onde as três pirâmides se alinham sobre o deserto." },
+    "sphinx": { "title": "Grande Esfinge e Templo do Vale", "body": "A fotografia clássica e as salas de granito ao lado.", "details": "Atravesse o Templo do Vale de Quéfren, construído com enormes blocos de granito, até ao terraço em frente à Grande Esfinge." },
+    "khufu": { "title": "Opcional: o interior da pirâmide de Quéops", "body": "Sujeito à disponibilidade de bilhetes e a custo adicional.", "details": "As passagens interiores são estreitas, íngremes e quentes. Este bilhete não está incluído em nenhum dos pacotes e é adquirido à parte, apenas se o desejar." },
+    "brunch1": { "title": "Brunch e pausa climatizada", "body": "Um descanso perto do planalto antes do museu." },
+    "gem": { "title": "Grande Museu Egípcio", "body": "Cerca de 3,5 a 4 horas: as galerias de Tutancámon, a Grande Escadaria e o museu dos barcos de Quéops.", "details": "Uma tarde sem pressa no museu: a Grande Escadaria ladeada de estátuas reais, a coleção completa de Tutancámon e o barco solar reconstruído de Quéops. Inclui audioguia." },
+    "dinner1": { "title": "Jantar e regresso ao hotel", "body": "Jantar conforme o pacote escolhido e o itinerário final." },
+    "citadel": { "title": "Cidadela de Saladino e Mesquita de Muhammad Ali", "body": "A fortaleza histórica do Cairo e a sua emblemática mesquita de alabastro.", "details": "Das muralhas da Cidadela, a cidade estende-se a seus pés. Na Mesquita de Muhammad Ali, cúpulas e candeeiros suspensos compõem a imagem mais conhecida do horizonte do Cairo islâmico." },
+    "coptic": { "title": "Cairo copta", "body": "A Igreja Suspensa e as antigas igrejas do Cairo copta.", "details": "Um bairro tranquilo de ruelas estreitas, onde algumas das igrejas mais antigas do Egito se erguem dentro das muralhas da fortaleza romana da Babilónia." },
+    "nmec": { "title": "Museu Nacional da Civilização Egípcia", "body": "Incluindo a Sala das Múmias Reais, quando disponível.", "details": "A Sala das Múmias Reais apresenta reis e rainhas do antigo Egito num ambiente sereno e de luz suave — um contraponto marcante aos monumentos do Dia I." },
+    "brunch2": { "title": "Brunch e pausa climatizada", "body": "Uma pausa curta e repousante." },
+    "khan": { "title": "Khan el-Khalili e rua al-Muizz", "body": "Lojas, recordações e ruas antigas iluminadas à hora dourada.", "details": "Passeie pelo bazar histórico e continue pela rua al-Muizz, ladeada de mesquitas, madraças e fontes medievais, enquanto as lanternas se acendem." },
+    "evening2": { "title": "Jantar ou animação ao fim do dia", "body": "Conforme o programa confirmado; depois, regresso ao hotel." },
+    "transfer3": { "title": "Transfer privado para Sacará", "body": "Partida cedo, antes de as estradas encherem." },
+    "saqqara": { "title": "Pirâmide escalonada de Djoser e túmulos de Sacará", "body": "A mais antiga grande pirâmide de pedra do mundo e túmulos selecionados visitáveis.", "details": "A pirâmide escalonada de Djoser marca o momento em que o Egito começou a construir em pedra. Ali perto, túmulos selecionados conservam relevos pintados da vida quotidiana, das oferendas e do Nilo." },
+    "memphis": { "title": "Sítio arqueológico e museu de Mênfis", "body": "Veja a estátua colossal de Ramsés II.", "details": "Mênfis foi a primeira capital do Egito unificado. Hoje, o seu museu ao ar livre guarda o colosso de calcário de Ramsés II, deitado numa sala própria, e a esfinge de alabastro." },
+    "brunch3": { "title": "Brunch e pausa climatizada", "body": "Um brunch rápido perto de Sacará." },
+    "hotel3": { "title": "Tempo para relaxar no hotel", "body": "Descanse e prepare-se para a noite." },
+    "felucca": { "title": "Jantar numa feluca ao pôr do sol no Nilo", "body": "Uma feluca tradicional à hora do pôr do sol, se as condições o permitirem, com jantar incluído.", "details": "Um veleiro de madeira, o rio e as luzes da cidade a acenderem-se nas duas margens. O jantar na feluca do Dia III está incluído nos dois pacotes." }
   },
   "places": {
-    "giza": "Giza Pyramids",
-    "sphinx": "Great Sphinx & Valley Temple",
-    "gem": "Grand Egyptian Museum",
-    "citadel": "Citadel & Muhammad Ali Mosque",
-    "coptic": "Coptic Cairo",
-    "nmec": "National Museum of Egyptian Civilization",
+    "giza": "Pirâmides de Gizé",
+    "sphinx": "Grande Esfinge e Templo do Vale",
+    "gem": "Grande Museu Egípcio",
+    "citadel": "Cidadela e Mesquita de Muhammad Ali",
+    "coptic": "Cairo copta",
+    "nmec": "Museu Nacional da Civilização Egípcia",
     "khan": "Khan el-Khalili",
-    "muizz": "Al-Muizz Street",
-    "saqqara": "Saqqara & the Step Pyramid",
-    "memphis": "Memphis & Ramses II",
-    "nile": "The Nile at Cairo",
-    "muizzBody": "A historic street of medieval mosques, madrasas and fountains, explored on foot at golden hour.",
-    "nileBody": "The felucca departure point is confirmed with your final itinerary; the marker shows the river at central Cairo.",
-    "mapNote": "Positions are geographically accurate; the river and route lines are illustrative. Travel times depend on traffic and are confirmed with your itinerary.",
-    "allDays": "All days",
-    "selectPlace": "Select a place on the map"
+    "muizz": "Rua al-Muizz",
+    "saqqara": "Sacará e a pirâmide escalonada",
+    "memphis": "Mênfis e Ramsés II",
+    "nile": "O Nilo no Cairo",
+    "muizzBody": "Uma rua histórica de mesquitas, madraças e fontes medievais, explorada a pé à hora dourada.",
+    "nileBody": "O ponto de embarque da feluca é confirmado com o itinerário final; o marcador indica o rio no centro do Cairo.",
+    "mapNote": "As posições são geograficamente exatas; o traçado do rio e das rotas é ilustrativo. Os tempos de deslocação dependem do trânsito e são confirmados com o itinerário.",
+    "allDays": "Todos os dias",
+    "selectPlace": "Selecione um lugar no mapa"
   },
   "experience": {
-    "eyebrow": "The flagship journey",
-    "title": "Cairo & Giza — a three-day journey through ancient Egypt",
-    "body": "Explore Egypt's extraordinary history, from the Great Pyramids to royal treasures and ancient temples, with private transportation and a carefully planned itinerary.",
-    "explorerTitle": "Explore the journey, day by day",
-    "explorerHint": "Choose a day, then open any moment for details.",
-    "legend": "Legend",
-    "fullItinerary": "See the detailed itinerary",
-    "eraTitle": "Five thousand years in three days",
-    "eraBody": "The journey moves through Egypt's history almost in order: from the first stone pyramid to the Old Kingdom giants, the New Kingdom's royal treasures, Roman-era Christian Cairo, the Islamic city of the Fatimids and Mamluks, and the Ottoman-era domes of the Citadel.",
+    "eyebrow": "A viagem de referência",
+    "title": "Cairo e Gizé — três dias pelo antigo Egito",
+    "body": "Explore a extraordinária história do Egito, das grandes pirâmides aos tesouros reais e aos templos antigos, com transporte privado e um itinerário planeado com cuidado.",
+    "explorerTitle": "A viagem, dia a dia",
+    "explorerHint": "Escolha um dia e abra cada momento para ver os detalhes.",
+    "legend": "Legenda",
+    "fullItinerary": "Ver o itinerário detalhado",
+    "eraTitle": "Cinco mil anos em três dias",
+    "eraBody": "A viagem percorre a história do Egito quase por ordem: da primeira pirâmide de pedra aos gigantes do Império Antigo, dos tesouros reais do Império Novo ao Cairo cristão da época romana, até à cidade islâmica dos fatímidas e mamelucos e às cúpulas otomanas da Cidadela.",
     "eras": [
-      {
-        "period": "c. 2670 BC",
-        "name": "Step Pyramid of Djoser",
-        "day": 3
-      },
-      {
-        "period": "c. 2560 BC",
-        "name": "Great Pyramid of Khufu",
-        "day": 1
-      },
-      {
-        "period": "c. 1323 BC",
-        "name": "Treasures of Tutankhamun",
-        "day": 1
-      },
-      {
-        "period": "c. 1250 BC",
-        "name": "Colossus of Ramses II",
-        "day": 3
-      },
-      {
-        "period": "c. 4th–7th c. AD",
-        "name": "Churches of Coptic Cairo",
-        "day": 2
-      },
-      {
-        "period": "from AD 969",
-        "name": "Fatimid Cairo & Al-Muizz Street",
-        "day": 2
-      },
-      {
-        "period": "AD 1176",
-        "name": "Citadel of Saladin",
-        "day": 2
-      },
-      {
-        "period": "AD 1830–1848",
-        "name": "Mosque of Muhammad Ali",
-        "day": 2
-      }
+      { "period": "c. 2670 a.C.", "name": "Pirâmide escalonada de Djoser", "day": 3 },
+      { "period": "c. 2560 a.C.", "name": "Grande Pirâmide de Quéops", "day": 1 },
+      { "period": "c. 1323 a.C.", "name": "Tesouros de Tutancámon", "day": 1 },
+      { "period": "c. 1250 a.C.", "name": "Colosso de Ramsés II", "day": 3 },
+      { "period": "séc. IV–VII d.C.", "name": "Igrejas do Cairo copta", "day": 2 },
+      { "period": "desde 969 d.C.", "name": "Cairo fatímida e rua al-Muizz", "day": 2 },
+      { "period": "1176 d.C.", "name": "Cidadela de Saladino", "day": 2 },
+      { "period": "1830–1848 d.C.", "name": "Mesquita de Muhammad Ali", "day": 2 }
     ],
-    "eraNote": "Dates are approximate, as is customary for ancient chronology."
+    "eraNote": "As datas são aproximadas, como é habitual na cronologia antiga."
   },
   "itinerary": {
-    "eyebrow": "Detailed itinerary",
-    "title": "Hour by hour",
-    "body": "The schedule below is the starting point for your journey. Moments marked as part of the meals upgrade are included only with the €465 package.",
-    "print": "Print or save as PDF",
-    "includedTitle": "What's included",
-    "notIncludedTitle": "Not included",
-    "goodToKnowTitle": "Good to know",
+    "eyebrow": "Itinerário detalhado",
+    "title": "Hora a hora",
+    "body": "O programa abaixo é o ponto de partida da sua viagem. Os momentos assinalados como parte do suplemento de refeições só estão incluídos no pacote de 465 €.",
+    "print": "Imprimir ou guardar em PDF",
+    "includedTitle": "O que está incluído",
+    "notIncludedTitle": "Não incluído",
+    "goodToKnowTitle": "Bom saber",
     "notIncluded": [
-      "Meals not specifically included in the selected package",
-      "Optional entry tickets, including the interior of the Pyramid of Khufu",
-      "Tips and gratuities",
-      "Personal expenses, shopping and souvenirs",
-      "Additional food, drinks or activities not expressly included",
-      "Hotel accommodation and flights",
-      "Anything not explicitly listed as included"
+      "Refeições não expressamente incluídas no pacote escolhido",
+      "Bilhetes opcionais, incluindo o interior da pirâmide de Quéops",
+      "Gorjetas",
+      "Despesas pessoais, compras e recordações",
+      "Comida, bebidas ou atividades adicionais não expressamente incluídas",
+      "Alojamento e voos",
+      "Tudo o que não esteja explicitamente indicado como incluído"
     ],
     "goodToKnow": [
-      "Wear comfortable clothing and walking shoes.",
-      "Dress modestly when visiting mosques and churches.",
-      "Timings may change due to traffic or opening hours.",
-      "The Khufu interior has narrow passages and steep steps.",
-      "Please follow photography rules at each site.",
-      "Carry some Egyptian pounds for small purchases and tips."
+      "Use roupa confortável e calçado para caminhar.",
+      "Vista-se de forma recatada ao visitar mesquitas e igrejas.",
+      "Os horários podem mudar devido ao trânsito ou aos horários de abertura.",
+      "O interior de Quéops tem passagens estreitas e degraus íngremes.",
+      "Respeite as regras de fotografia de cada local.",
+      "Leve algumas libras egípcias para pequenas compras e gorjetas."
     ]
   },
   "packages": {
-    "eyebrow": "Packages",
-    "title": "Two clear ways to travel",
-    "body": "One private journey, two options. Choose the standard experience, or let every brunch and dinner be arranged for you.",
-    "standard": {
-      "name": "Standard Private Experience",
-      "short": "Standard",
-      "summary": "The complete three-day private itinerary with transportation, listed admissions, guiding and the sunset felucca dinner."
-    },
-    "upgrade": {
-      "name": "Private Experience with Meals Upgrade",
-      "short": "With meals",
-      "badge": "With meals",
-      "summary": "Everything in the standard experience, plus brunch on all three days and dinner on Days 1 and 2.",
-      "formula": "Standard experience {standard} + meals upgrade {upgrade} per person"
-    },
-    "choose": "Choose this option",
+    "eyebrow": "Pacotes",
+    "title": "Duas formas claras de viajar",
+    "body": "Uma viagem privada, duas opções. Escolha a experiência padrão ou deixe que cada brunch e cada jantar sejam organizados para si.",
+    "standard": { "name": "Experiência privada padrão", "short": "Padrão", "summary": "O itinerário privado completo de três dias, com transporte, entradas nos locais indicados, guias e jantar numa feluca ao pôr do sol." },
+    "upgrade": { "name": "Experiência privada com suplemento de refeições", "short": "Com refeições", "badge": "Com refeições", "summary": "Tudo o que inclui a experiência padrão, mais brunch nos três dias e jantar nos Dias 1 e 2.", "formula": "Experiência padrão {standard} + suplemento de refeições {upgrade} por pessoa" },
+    "choose": "Escolher esta opção",
     "included": [
-      "Three-day private Cairo and Giza experience",
-      "Private modern air-conditioned transportation",
-      "Hotel pickup and drop-off",
-      "Standard admission tickets for listed attractions, as confirmed in the final itinerary",
-      "Guides at selected attractions, with language options subject to availability",
-      "Museum audio guide / headset",
-      "Bottled water and complimentary snacks",
-      "Booking and coordination of listed activities",
-      "Sunset felucca ride on the Nile with dinner on Day 3"
+      "Experiência privada de três dias no Cairo e em Gizé",
+      "Transporte privado em veículo moderno e climatizado",
+      "Recolha e regresso ao hotel",
+      "Bilhetes de entrada padrão nos locais indicados, conforme o itinerário final",
+      "Guias em locais selecionados, idiomas sujeitos a disponibilidade",
+      "Audioguia / auscultadores no museu",
+      "Água engarrafada e snacks de cortesia",
+      "Reserva e coordenação das atividades indicadas",
+      "Passeio de feluca ao pôr do sol no Nilo com jantar no Dia 3"
     ],
-    "upgradeExtras": [
-      "Brunch on Days 1, 2 and 3",
-      "Dinner on Days 1 and 2"
-    ],
-    "compareTitle": "Compare inclusions",
-    "compareFeature": "Inclusion",
-    "yes": "Included",
-    "no": "Not included",
-    "calcTitle": "Your journey at a glance",
-    "calcTravelers": "Travelers",
-    "calcPackage": "Package",
-    "calcTotal": "Total for two travelers",
-    "calcTotalNote": "{perPerson} × 2 travelers",
-    "calcCustom": "Prices are based on two travelers booking together. For {count} travelers, Mohamed will prepare a custom quote.",
-    "calcCta": "Request this journey",
-    "mealsEyebrow": "Optional enhancement",
-    "mealsTitle": "The meals upgrade: {upgrade} per person",
-    "mealsBody": "The standard package costs {standard} per person. The meals upgrade adds {upgrade} per person, making the total {total} per person. The exact restaurant, menu and included selection are confirmed before your trip.",
-    "brunchTitle": "Brunch · Days 1, 2 & 3",
-    "brunchBody": "One drink and one light meal per person, such as a croissant, sandwich or similar item.",
-    "dinnerTitle": "Dinner · Days 1 & 2",
-    "dinnerBody": "One starter or appetizer, one main course and one drink per person, according to the agreed selection.",
+    "upgradeExtras": ["Brunch nos Dias 1, 2 e 3", "Jantar nos Dias 1 e 2"],
+    "compareTitle": "Comparar serviços",
+    "compareFeature": "Serviço",
+    "yes": "Incluído",
+    "no": "Não incluído",
+    "calcTitle": "A sua viagem num relance",
+    "calcTravelers": "Viajantes",
+    "calcPackage": "Pacote",
+    "calcTotal": "Total para dois viajantes",
+    "calcTotalNote": "{perPerson} × 2 viajantes",
+    "calcCustom": "Os preços baseiam-se em dois viajantes que reservam em conjunto. Para {count} viajantes, Mohamed prepara um orçamento personalizado.",
+    "calcCta": "Pedir esta viagem",
+    "mealsEyebrow": "Opção adicional",
+    "mealsTitle": "O suplemento de refeições: {upgrade} por pessoa",
+    "mealsBody": "O pacote padrão custa {standard} por pessoa. O suplemento de refeições acrescenta {upgrade} por pessoa, num total de {total} por pessoa. O restaurante, o menu e a seleção incluída são confirmados antes da viagem.",
+    "brunchTitle": "Brunch · Dias 1, 2 e 3",
+    "brunchBody": "Uma bebida e uma refeição ligeira por pessoa, como um croissant, uma sanduíche ou semelhante.",
+    "dinnerTitle": "Jantar · Dias 1 e 2",
+    "dinnerBody": "Uma entrada, um prato principal e uma bebida por pessoa, conforme a seleção acordada.",
     "mealsNotes": [
-      "The Day 3 felucca dinner is already included in the standard package and is not charged again.",
-      "Restaurants are selected for quality and location along the day's route and confirmed before the trip.",
-      "Additional food, drinks and items outside the agreed selection are paid for separately by the guest."
+      "O jantar na feluca do Dia 3 já está incluído no pacote padrão e não é cobrado novamente.",
+      "Os restaurantes são escolhidos pela qualidade e localização no percurso do dia e confirmados antes da viagem.",
+      "Comida, bebidas e extras fora da seleção acordada são pagos à parte pelo viajante."
     ],
-    "customTitle": "A different arrangement?",
-    "customBody": "Travelling as a larger group, on different dates or with particular interests? Tell us what you have in mind and we will prepare a custom quote.",
-    "customCta": "Request a custom quote"
+    "customTitle": "Uma organização diferente?",
+    "customBody": "Viaja num grupo maior, noutras datas ou com interesses específicos? Diga-nos o que tem em mente e preparamos um orçamento personalizado.",
+    "customCta": "Pedir orçamento personalizado"
   },
   "about": {
-    "eyebrow": "About",
+    "eyebrow": "Sobre",
     "title": "Mohamed Tamer",
-    "lead": "Mohamed Tamer was created to offer a more personal way to discover Egypt.",
-    "body": "Through carefully planned private journeys, thoughtful details and attentive coordination, the aim is to help every guest experience Egypt's history and culture in comfort, without the stress of organizing every detail alone.",
-    "body2": "Based in Cairo, Mohamed personally coordinates each journey — from the first message to the final evening on the Nile.",
-    "philosophyTitle": "The philosophy",
-    "philosophy": "Fewer things, done properly, with time to take them in.",
-    "principlesTitle": "How each journey is run",
+    "lead": "Mohamed Tamer nasceu para oferecer uma forma mais pessoal de descobrir o Egito.",
+    "body": "Com viagens privadas planeadas ao pormenor, detalhes pensados e uma coordenação atenta, o objetivo é que cada viajante viva a história e a cultura do Egito com conforto, sem o peso de organizar tudo sozinho.",
+    "body2": "Baseado no Cairo, Mohamed coordena pessoalmente cada viagem — da primeira mensagem à última noite no Nilo.",
+    "philosophyTitle": "A filosofia",
+    "philosophy": "Menos coisas, bem feitas, com tempo para as saborear.",
+    "principlesTitle": "Como decorre cada viagem",
     "principles": [
-      {
-        "title": "One point of contact",
-        "body": "You speak with Mohamed directly, before and during your trip, by WhatsApp or email."
-      },
-      {
-        "title": "Private to your party",
-        "body": "Transportation and coordination are never shared with other travelers."
-      },
-      {
-        "title": "Confirmed in writing",
-        "body": "Availability, arrangements and payment instructions are confirmed in writing before anything is booked."
-      },
-      {
-        "title": "Honest about the details",
-        "body": "Clear prices, clearly marked optional extras and realistic timings that respect opening hours, traffic and the heat."
-      }
+      { "title": "Um único contacto", "body": "Fala diretamente com Mohamed, antes e durante a viagem, por WhatsApp ou e-mail." },
+      { "title": "Só para o seu grupo", "body": "O transporte e a coordenação nunca são partilhados com outros viajantes." },
+      { "title": "Confirmado por escrito", "body": "Disponibilidade, organização e instruções de pagamento são confirmadas por escrito antes de qualquer reserva." },
+      { "title": "Honestidade nos detalhes", "body": "Preços claros, extras bem assinalados e horários realistas que respeitam aberturas, trânsito e calor." }
     ]
   },
   "gallery": {
-    "eyebrow": "Gallery",
-    "title": "Egypt, in detail",
-    "body": "The places you will visit, as they look today.",
-    "filterAll": "All",
-    "close": "Close",
-    "prev": "Previous",
-    "next": "Next",
-    "note": "Photographs are illustrative of the destinations visited. Credits and licences are listed below each image.",
+    "eyebrow": "Galeria",
+    "title": "O Egito, em detalhe",
+    "body": "Os lugares que vai visitar, tal como são hoje.",
+    "filterAll": "Tudo",
+    "close": "Fechar",
+    "prev": "Anterior",
+    "next": "Seguinte",
+    "note": "As fotografias ilustram os locais visitados. Os créditos e as licenças estão indicados abaixo.",
     "captions": {
-      "gizaGolden": "The Giza Plateau at sunset",
-      "gizaDusk": "The pyramids at dusk",
-      "giza": "The three Great Pyramids of Giza",
-      "sphinx": "The Great Sphinx, Giza",
-      "gemInterior": "Ramses II in the Grand Hall, Grand Egyptian Museum",
-      "tutankhamun": "The golden mask of Tutankhamun",
-      "tutankhamunGallery": "In the Tutankhamun galleries",
-      "coptic": "The Hanging Church, Coptic Cairo",
-      "copticQuarter": "Coptic Cairo and the fortress of Babylon",
-      "khan": "Khan el-Khalili bazaar",
-      "khanLanterns": "Lanterns of historic Cairo",
-      "saqqara": "The Step Pyramid of Djoser, Saqqara",
-      "saqqaraWide": "Saqqara, the first pyramid",
-      "memphisGarden": "Statue of Ramses II",
-      "felucca": "A felucca on the Nile at sunset",
-      "cuisine": "Koshari, a Cairo classic"
+      "gizaGolden": "O planalto de Gizé ao pôr do sol",
+      "gizaDusk": "As pirâmides ao anoitecer",
+      "giza": "As três grandes pirâmides de Gizé",
+      "sphinx": "A Grande Esfinge, Gizé",
+      "gemInterior": "Ramsés II no Grande Átrio do Grande Museu Egípcio",
+      "tutankhamun": "A máscara de ouro de Tutancámon",
+      "tutankhamunGallery": "Nas galerias de Tutancámon",
+      "coptic": "A Igreja Suspensa, Cairo copta",
+      "copticQuarter": "O Cairo copta e a fortaleza da Babilónia",
+      "khan": "O bazar de Khan el-Khalili",
+      "khanLanterns": "Lanternas do Cairo histórico",
+      "saqqara": "A pirâmide escalonada de Djoser, Sacará",
+      "saqqaraWide": "Sacará, a primeira pirâmide",
+      "memphisGarden": "Estátua de Ramsés II",
+      "felucca": "Uma feluca no Nilo ao pôr do sol",
+      "cuisine": "Koshari, um clássico do Cairo"
     }
   },
   "faq": {
-    "eyebrow": "FAQ",
-    "title": "Frequently asked questions",
-    "body": "If your question isn't answered here, message us on WhatsApp.",
+    "eyebrow": "Perguntas",
+    "title": "Perguntas frequentes",
+    "body": "Não encontra a resposta? Envie-nos uma mensagem no WhatsApp.",
     "items": [
-      {
-        "q": "What is included in the €380 standard package?",
-        "a": "The three-day private experience with private air-conditioned transportation, hotel pickup and drop-off, standard admission tickets for the listed attractions as confirmed in your final itinerary, guides at selected attractions, a museum audio guide, bottled water and snacks, coordination of the listed activities, and the sunset felucca ride with dinner on Day 3."
-      },
-      {
-        "q": "What does the €465 meals-upgrade package include?",
-        "a": "Everything in the standard package, plus brunch on Days 1, 2 and 3 (one drink and one light meal per person) and dinner on Days 1 and 2 (one starter, one main course and one drink per person). The Day 3 felucca dinner is already included and is not charged twice."
-      },
-      {
-        "q": "Is the price per person?",
-        "a": "Yes. Both prices are per person, based on two travelers booking together. For other group sizes, please ask for a quote."
-      },
-      {
-        "q": "Is the experience private?",
-        "a": "Yes. Transportation and coordination are private to your party; you will not be combined with other travelers."
-      },
-      {
-        "q": "How many travelers can join?",
-        "a": "The experience is designed for small private parties. Tell us your group size in the inquiry form and we will confirm the arrangements."
-      },
-      {
-        "q": "Can the itinerary be customized?",
-        "a": "Within reason, yes. Mention your interests or requests in the inquiry form and we will advise what is possible."
-      },
-      {
-        "q": "Are hotel accommodation and flights included?",
-        "a": "No. Accommodation and flights are not included. We collect you from your hotel or an agreed pickup point."
-      },
-      {
-        "q": "Can I request vegetarian, vegan, or allergy-aware meals?",
-        "a": "Please share any dietary requirements in the inquiry form. We will do our best to arrange suitable options and confirm what is available before the trip."
-      },
-      {
-        "q": "Is entry inside the Great Pyramid included?",
-        "a": "No. Entry inside the Pyramid of Khufu is optional, subject to ticket availability, and paid separately."
-      },
-      {
-        "q": "What happens if an attraction is closed?",
-        "a": "Timings and access can change due to opening hours, ticket availability, weather and traffic. If a site is unexpectedly closed, we will suggest the closest suitable alternative."
-      },
-      {
-        "q": "How do I confirm a booking?",
-        "a": "Send an inquiry with your details. We will reply personally to confirm availability, final arrangements and payment instructions. Your booking is confirmed only once we have confirmed it to you in writing."
-      },
-      {
-        "q": "What are the cancellation and payment terms?",
-        "a": "Payment and cancellation terms are shared with you in writing before you confirm. Please see our Cancellation & Refund Policy."
-      }
+      { "q": "O que inclui o pacote padrão de 380 €?", "a": "A experiência privada de três dias com transporte privado climatizado, recolha e regresso ao hotel, bilhetes de entrada padrão nos locais indicados conforme o itinerário final, guias em locais selecionados, audioguia no museu, água e snacks, coordenação das atividades indicadas e o passeio de feluca ao pôr do sol com jantar no Dia 3." },
+      { "q": "O que inclui o pacote com suplemento de refeições de 465 €?", "a": "Tudo o que inclui o pacote padrão, mais brunch nos Dias 1, 2 e 3 (uma bebida e uma refeição ligeira por pessoa) e jantar nos Dias 1 e 2 (uma entrada, um prato principal e uma bebida por pessoa). O jantar na feluca do Dia 3 já está incluído e não é cobrado duas vezes." },
+      { "q": "O preço é por pessoa?", "a": "Sim. Ambos os preços são por pessoa, para dois viajantes que reservam em conjunto. Para outros tamanhos de grupo, peça um orçamento." },
+      { "q": "A experiência é privada?", "a": "Sim. O transporte e a coordenação são exclusivos do seu grupo; não viajará com outros passageiros." },
+      { "q": "Quantos viajantes podem participar?", "a": "A experiência foi pensada para pequenos grupos privados. Indique o número de pessoas no formulário e confirmaremos a organização." },
+      { "q": "O itinerário pode ser personalizado?", "a": "Dentro do razoável, sim. Indique os seus interesses ou pedidos no formulário e diremos o que é possível." },
+      { "q": "O hotel e os voos estão incluídos?", "a": "Não. O alojamento e os voos não estão incluídos. Recolhemo-lo no hotel ou num ponto combinado." },
+      { "q": "Posso pedir refeições vegetarianas, veganas ou adequadas a alergias?", "a": "Indique as suas necessidades alimentares no formulário. Faremos o possível para garantir opções adequadas e confirmaremos o que está disponível antes da viagem." },
+      { "q": "A entrada no interior da Grande Pirâmide está incluída?", "a": "Não. A entrada no interior da pirâmide de Quéops é opcional, depende da disponibilidade de bilhetes e é paga à parte." },
+      { "q": "O que acontece se um local estiver fechado?", "a": "Horários e acessos podem mudar devido aos horários de abertura, à disponibilidade de bilhetes, ao clima e ao trânsito. Se um local fechar inesperadamente, sugeriremos a alternativa adequada mais próxima." },
+      { "q": "Como confirmo uma reserva?", "a": "Envie um pedido com os seus dados. Respondemos pessoalmente para confirmar disponibilidade, organização final e instruções de pagamento. A reserva só fica confirmada após a nossa confirmação por escrito." },
+      { "q": "Quais são as condições de pagamento e cancelamento?", "a": "As condições de pagamento e cancelamento são enviadas por escrito antes da confirmação. Consulte também a nossa política de cancelamento e reembolso." }
     ],
-    "searchPlaceholder": "Search the questions…",
-    "noResults": "No matching question. Ask Mohamed directly on WhatsApp."
+    "searchPlaceholder": "Pesquisar nas perguntas…",
+    "noResults": "Nenhuma pergunta corresponde. Pergunte diretamente ao Mohamed no WhatsApp."
   },
   "plan": {
-    "eyebrow": "Plan your trip",
-    "title": "Begin your private journey",
-    "body": "Share a few details and Mohamed will reply personally. This is an inquiry — not a confirmed booking.",
-    "steps": [
-      "Your journey",
-      "Your details",
-      "Preferences",
-      "Review"
-    ],
-    "stepOf": "Step {current} of {total}",
+    "eyebrow": "Planear a viagem",
+    "title": "Comece a sua viagem privada",
+    "body": "Bastam alguns dados e Mohamed responde pessoalmente. Trata-se de um pedido — não de uma reserva confirmada.",
+    "steps": ["A viagem", "Os seus dados", "Preferências", "Resumo"],
+    "stepOf": "Passo {current} de {total}",
     "fields": {
-      "package": "Selected package",
-      "packageCustom": "Not sure yet / custom request",
-      "dates": "Preferred travel dates",
-      "dateFrom": "Arrival or first day",
-      "dateTo": "Last day",
-      "datesFlexible": "My dates are flexible",
-      "travelers": "Number of travelers",
-      "name": "Full name",
-      "email": "Email address",
-      "phone": "WhatsApp or phone number",
-      "phoneCode": "Country code",
-      "country": "Country of residence",
-      "hotel": "Hotel name or preferred pickup location",
-      "dietary": "Dietary requirements",
-      "accessibility": "Accessibility needs",
-      "requests": "Special requests or interests",
-      "contactMethod": "Preferred contact method",
-      "contactLanguage": "Preferred language for our conversation",
-      "consent": "I agree that my details are used to answer this inquiry, as described in the Privacy Policy.",
-      "optional": "optional"
+      "package": "Pacote escolhido",
+      "packageCustom": "Ainda não sei / pedido personalizado",
+      "dates": "Datas de viagem preferidas",
+      "dateFrom": "Chegada ou primeiro dia",
+      "dateTo": "Último dia",
+      "datesFlexible": "As minhas datas são flexíveis",
+      "travelers": "Número de viajantes",
+      "name": "Nome completo",
+      "email": "Endereço de e-mail",
+      "phone": "Número de WhatsApp ou telefone",
+      "phoneCode": "Indicativo do país",
+      "country": "País de residência",
+      "hotel": "Hotel ou local de recolha preferido",
+      "dietary": "Restrições alimentares",
+      "accessibility": "Necessidades de acessibilidade",
+      "requests": "Pedidos especiais ou interesses",
+      "contactMethod": "Contacto preferido",
+      "contactLanguage": "Idioma preferido para a nossa conversa",
+      "consent": "Aceito que os meus dados sejam utilizados para responder a este pedido, conforme a política de privacidade.",
+      "optional": "opcional"
     },
     "placeholders": {
-      "name": "As it appears on your passport",
-      "email": "name@example.com",
-      "phone": "Number without country code",
-      "hotel": "e.g. your hotel in Giza or Cairo",
-      "dietary": "Vegetarian, vegan, allergies…",
-      "accessibility": "Mobility, pace, anything we should know",
-      "requests": "Celebrations, interests, questions…"
+      "name": "Tal como consta do passaporte",
+      "email": "nome@exemplo.com",
+      "phone": "Número sem indicativo",
+      "hotel": "p. ex., o seu hotel em Gizé ou no Cairo",
+      "dietary": "Vegetariano, vegano, alergias…",
+      "accessibility": "Mobilidade, ritmo, tudo o que devamos saber",
+      "requests": "Celebrações, interesses, perguntas…"
     },
-    "contactMethods": {
-      "whatsapp": "WhatsApp",
-      "email": "Email"
-    },
+    "contactMethods": { "whatsapp": "WhatsApp", "email": "E-mail" },
     "errors": {
-      "required": "Please fill in this field.",
-      "email": "Please enter a valid email address.",
-      "phone": "Please enter a valid phone number.",
-      "travelers": "Please enter between 1 and 30 travelers.",
-      "dates": "Please choose your dates or mark them as flexible.",
-      "dateOrder": "The last day must be after the first day.",
-      "datePast": "Please choose a future date.",
-      "consent": "Please accept the privacy terms to send your inquiry.",
-      "tooMany": "Too many requests. Please wait a few minutes or contact us on WhatsApp.",
-      "server": "Your inquiry could not be sent. Please try again, or contact us directly on WhatsApp."
+      "required": "Preencha este campo.",
+      "email": "Introduza um endereço de e-mail válido.",
+      "phone": "Introduza um número de telefone válido.",
+      "travelers": "Indique entre 1 e 30 viajantes.",
+      "dates": "Escolha as datas ou indique que são flexíveis.",
+      "dateOrder": "O último dia tem de ser posterior ao primeiro.",
+      "datePast": "Escolha uma data futura.",
+      "consent": "Aceite as condições de privacidade para enviar o pedido.",
+      "tooMany": "Demasiados pedidos. Aguarde alguns minutos ou contacte-nos pelo WhatsApp.",
+      "server": "Não foi possível enviar o pedido. Tente novamente ou contacte-nos diretamente pelo WhatsApp."
     },
-    "summaryTitle": "Your journey brief",
-    "summaryBody": "Please check your details before sending.",
-    "summaryEstimate": "Estimated total",
-    "summaryEstimateCustom": "Custom quote",
-    "edit": "Edit",
-    "submit": "Send inquiry",
-    "sending": "Sending…",
-    "successTitle": "Thank you, {name}.",
-    "successBody": "Your inquiry has been received. Mohamed will reply personally to confirm availability and arrangements, usually within one day.",
-    "successWhatsapp": "Continue on WhatsApp",
-    "successWhatsappNote": "Prefer to talk now? Send your journey brief directly on WhatsApp.",
-    "whatsappBrief": "Hello Mohamed, I just sent an inquiry from your website.\nName: {name}\nPackage: {package}\nDates: {dates}\nTravelers: {travelers}",
-    "flexible": "Flexible",
-    "asideTitle": "Prefer to talk first?",
-    "asideBody": "Message Mohamed on WhatsApp or email — whichever suits you.",
-    "privacyNote": "Your details are used only to answer your inquiry and plan your trip."
+    "summaryTitle": "O resumo da sua viagem",
+    "summaryBody": "Verifique os seus dados antes de enviar.",
+    "summaryEstimate": "Total estimado",
+    "summaryEstimateCustom": "Orçamento personalizado",
+    "edit": "Editar",
+    "submit": "Enviar pedido",
+    "sending": "A enviar…",
+    "successTitle": "Obrigado, {name}.",
+    "successBody": "Recebemos o seu pedido. Mohamed responderá pessoalmente para confirmar disponibilidade e organização, normalmente no prazo de um dia.",
+    "successWhatsapp": "Continuar no WhatsApp",
+    "successWhatsappNote": "Prefere falar já? Envie o resumo da viagem diretamente pelo WhatsApp.",
+    "whatsappBrief": "Olá Mohamed, acabei de enviar um pedido através do seu site.\nNome: {name}\nPacote: {package}\nDatas: {dates}\nViajantes: {travelers}",
+    "flexible": "Flexíveis",
+    "asideTitle": "Prefere falar primeiro?",
+    "asideBody": "Escreva ao Mohamed pelo WhatsApp ou por e-mail, como preferir.",
+    "privacyNote": "Os seus dados são usados apenas para responder ao pedido e planear a viagem."
   },
   "concierge": {
     "label": "Concierge",
-    "title": "Your concierge in Cairo",
-    "cairoTime": "Local time in Cairo",
-    "sunset": "Sunset in Cairo today",
-    "sunsetNote": "Your Day III felucca is arranged around sunset.",
-    "whatsapp": "Message on WhatsApp",
-    "email": "Send an email",
-    "plan": "Plan your trip"
+    "title": "O seu concierge no Cairo",
+    "cairoTime": "Hora local no Cairo",
+    "sunset": "Pôr do sol hoje no Cairo",
+    "sunsetNote": "A feluca do Dia III é organizada em torno do pôr do sol.",
+    "whatsapp": "Mensagem no WhatsApp",
+    "email": "Enviar e-mail",
+    "plan": "Planear viagem"
   },
   "footer": {
-    "tagline": "Discover Egypt beyond time.",
-    "explore": "Explore",
-    "contact": "Contact",
-    "policies": "Policies",
-    "location": "Cairo, Egypt",
-    "rights": "© {year} Mohamed Tamer. Itineraries, timings and access are subject to confirmation.",
-    "imagesNote": "Images are illustrative of the destinations visited.",
-    "credits": "Photo credits"
+    "tagline": "O Egito, para além do tempo.",
+    "explore": "Explorar",
+    "contact": "Contacto",
+    "policies": "Informação legal",
+    "location": "Cairo, Egito",
+    "rights": "© {year} Mohamed Tamer. Itinerários, horários e acessos sujeitos a confirmação.",
+    "imagesNote": "As imagens ilustram os locais visitados.",
+    "credits": "Créditos fotográficos"
   },
   "legal": {
-    "lastUpdated": "Last updated: {date}",
-    "reviewNote": "These terms are a summary and are confirmed in writing before any booking.",
+    "lastUpdated": "Última atualização: {date}",
+    "reviewNote": "Estas condições são um resumo e são confirmadas por escrito antes de qualquer reserva.",
     "privacy": {
-      "title": "Privacy Policy",
+      "title": "Política de privacidade",
       "sections": [
-        {
-          "h": "What we collect",
-          "p": "We collect only the information you send through our inquiry form: your name, email address, phone or WhatsApp number, country of residence, travel dates, number of travelers, selected package, pickup location, dietary and accessibility notes, special requests, and your preferred contact method and language."
-        },
-        {
-          "h": "Why we use it",
-          "p": "Your information is used to respond to your inquiry, prepare your journey and communicate with you about it. We do not sell your information or use it for unrelated marketing."
-        },
-        {
-          "h": "Where it is stored",
-          "p": "Inquiries are stored in a secure, access-controlled database and are accessible only to Mohamed Tamer for trip planning. A copy of each new inquiry is sent to our business email so we can reply quickly."
-        },
-        {
-          "h": "How long we keep it",
-          "p": "We keep inquiry information only as long as needed to plan and follow up on your journey, and for record-keeping where required."
-        },
-        {
-          "h": "Your rights",
-          "p": "You may ask us to view, correct or delete your information at any time by contacting us by email or WhatsApp."
-        },
-        {
-          "h": "Cookies",
-          "p": "This website uses a single preference cookie to remember your chosen language. It does not use advertising or tracking cookies."
-        }
+        { "h": "O que recolhemos", "p": "Recolhemos apenas as informações que envia pelo formulário de pedido: nome, endereço de e-mail, número de telefone ou WhatsApp, país de residência, datas de viagem, número de viajantes, pacote escolhido, local de recolha, informações alimentares e de acessibilidade, pedidos especiais e o contacto e idioma preferidos." },
+        { "h": "Para que as usamos", "p": "As suas informações servem para responder ao pedido, preparar a viagem e comunicar consigo sobre ela. Não vendemos os seus dados nem os usamos para marketing não relacionado." },
+        { "h": "Onde são guardadas", "p": "Os pedidos são guardados numa base de dados segura e de acesso controlado, acessível apenas a Mohamed Tamer para o planeamento das viagens. Uma cópia de cada novo pedido é enviada para o nosso e-mail profissional para podermos responder rapidamente." },
+        { "h": "Durante quanto tempo", "p": "Guardamos as informações apenas durante o tempo necessário para planear e acompanhar a viagem e para os registos que sejam obrigatórios." },
+        { "h": "Os seus direitos", "p": "Pode, a qualquer momento, pedir-nos para consultar, corrigir ou eliminar os seus dados, contactando-nos por e-mail ou WhatsApp." },
+        { "h": "Cookies", "p": "Este site utiliza um único cookie de preferência para memorizar o idioma escolhido. Não utiliza cookies de publicidade nem de rastreamento." }
       ]
     },
     "terms": {
-      "title": "Terms and Conditions",
+      "title": "Termos e condições",
       "sections": [
-        {
-          "h": "Inquiries and bookings",
-          "p": "Submitting an inquiry does not create a booking. A booking exists only once we confirm availability, arrangements and payment instructions to you in writing."
-        },
-        {
-          "h": "Prices",
-          "p": "Prices are per person, based on two travelers booking together. Other group sizes and arrangements are quoted individually."
-        },
-        {
-          "h": "Itinerary changes",
-          "p": "Itineraries, timings and access may change because of opening hours, ticket availability, weather, traffic and operational conditions. If a site is unavailable, we will suggest the closest suitable alternative."
-        },
-        {
-          "h": "What is not included",
-          "p": "Optional extras, including the interior of the Pyramid of Khufu, tips, personal expenses, accommodation, flights and anything not explicitly listed as included are the guest's responsibility."
-        },
-        {
-          "h": "Conduct at sites",
-          "p": "Guests are asked to follow the rules of each site, including dress codes at religious sites and photography restrictions."
-        }
+        { "h": "Pedidos e reservas", "p": "O envio de um pedido não cria uma reserva. A reserva só existe depois de confirmarmos por escrito a disponibilidade, a organização e as instruções de pagamento." },
+        { "h": "Preços", "p": "Os preços são por pessoa, para dois viajantes que reservam em conjunto. Outros tamanhos de grupo e organizações são orçamentados individualmente." },
+        { "h": "Alterações ao itinerário", "p": "Itinerários, horários e acessos podem mudar devido a horários de abertura, disponibilidade de bilhetes, clima, trânsito e condições operacionais. Se um local não estiver disponível, sugeriremos a alternativa adequada mais próxima." },
+        { "h": "O que não está incluído", "p": "Extras opcionais, incluindo o interior da pirâmide de Quéops, gorjetas, despesas pessoais, alojamento, voos e tudo o que não esteja explicitamente indicado como incluído são da responsabilidade do viajante." },
+        { "h": "Conduta nos locais", "p": "Pede-se aos viajantes que respeitem as regras de cada local, incluindo o vestuário adequado em locais religiosos e as restrições à fotografia." }
       ]
     },
     "cancellation": {
-      "title": "Cancellation and Refund Policy",
+      "title": "Política de cancelamento e reembolso",
       "sections": [
-        {
-          "h": "Before you book",
-          "p": "Cancellation and refund terms are shared with you in writing before you confirm your booking, together with the payment instructions."
-        },
-        {
-          "h": "Changes to your trip",
-          "p": "If you need to change your dates or arrangements, contact us as early as possible and we will do our best to accommodate the change."
-        },
-        {
-          "h": "Closures outside our control",
-          "p": "If an attraction is closed or unavailable for reasons outside our control, we will suggest the closest suitable alternative."
-        },
-        {
-          "h": "Weather",
-          "p": "The sunset felucca takes place when weather and river conditions permit. If it cannot go ahead, we will discuss an alternative with you."
-        }
+        { "h": "Antes de reservar", "p": "As condições de cancelamento e reembolso são enviadas por escrito antes da confirmação da reserva, juntamente com as instruções de pagamento." },
+        { "h": "Alterações à viagem", "p": "Se precisar de alterar as datas ou a organização, contacte-nos o mais cedo possível e faremos o possível para acomodar a alteração." },
+        { "h": "Encerramentos alheios à nossa vontade", "p": "Se um local estiver fechado ou indisponível por motivos alheios à nossa vontade, sugeriremos a alternativa adequada mais próxima." },
+        { "h": "Clima", "p": "A feluca ao pôr do sol realiza-se quando o clima e as condições do rio o permitem. Caso não seja possível, combinaremos consigo uma alternativa." }
       ]
     }
   },
   "notFound": {
-    "title": "This page has wandered into the desert.",
-    "body": "The page you are looking for does not exist or has moved.",
-    "cta": "Return home"
+    "title": "Esta página perdeu-se no deserto.",
+    "body": "A página que procura não existe ou foi movida.",
+    "cta": "Voltar ao início"
   }
 }

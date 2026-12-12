@@ -129,12 +129,12 @@ export async function CompareTable() {
       <div className="container-page">
         <h2 className="h-section">{t("compareTitle")}</h2>
         <div className="mt-10 overflow-x-auto">
-          <table className="w-full min-w-[34rem] border-collapse text-sm">
+          <table className="w-full table-fixed border-collapse text-sm">
             <thead>
               <tr className="border-b border-sandstone text-start">
                 <th scope="col" className="py-4 pe-4 text-start font-normal text-stone">{t("compareFeature")}</th>
-                <th scope="col" className="w-36 py-4 text-center font-serif text-lg font-medium">{t("standard.short")}</th>
-                <th scope="col" className="w-36 bg-obsidian py-4 text-center font-serif text-lg font-medium text-ivory">{t("upgrade.short")}</th>
+                <th scope="col" className="w-[5.5rem] py-4 text-center font-serif text-base font-medium sm:w-36 sm:text-lg">{t("standard.short")}</th>
+                <th scope="col" className="w-[5.5rem] bg-obsidian py-4 text-center font-serif text-base font-medium text-ivory sm:w-36 sm:text-lg">{t("upgrade.short")}</th>
               </tr>
             </thead>
             <tbody>
