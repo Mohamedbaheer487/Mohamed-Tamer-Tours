@@ -1,0 +1,98 @@
+{
+  "gizaGolden": {
+    "file": "gizaGolden.jpg",
+    "credit": "Ruben Hanssen / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/2dp1Ud5gG2A"
+  },
+  "giza": {
+    "file": "giza.jpg",
+    "credit": "Osama Elsayed / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/vqRMXgVtGXM"
+  },
+  "sphinx": {
+    "file": "sphinx.jpg",
+    "credit": "Hongbin / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/xL5d-lPQyaY"
+  },
+  "gemInterior": {
+    "file": "gemInterior.jpg",
+    "credit": "Aleksei Filimonov / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/OQdoSPttMmI"
+  },
+  "tutankhamun": {
+    "file": "tutankhamun.jpg",
+    "credit": "Colin Hobson / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/HQ7VAC5050w"
+  },
+  "tutankhamunGallery": {
+    "file": "tutankhamunGallery.jpg",
+    "credit": "Suzi Kim / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/AVUvVdVKcSg"
+  },
+  "coptic": {
+    "file": "coptic.jpg",
+    "credit": "Dilip Poddar / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/CCL8cr2Oqk0"
+  },
+  "copticQuarter": {
+    "file": "copticQuarter.jpg",
+    "credit": "2H Media / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/DEP7pQ3vHPE"
+  },
+  "khan": {
+    "file": "khan.jpg",
+    "credit": "Thales Botelho de Sousa / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/MB2eoqiNKiw"
+  },
+  "khanLanterns": {
+    "file": "khanLanterns.jpg",
+    "credit": "Mounir Abdi / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/33Sf0w309Lo"
+  },
+  "saqqara": {
+    "file": "saqqara.jpg",
+    "credit": "Dmitrii Zhodzishskii / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/KF-jt0tLpck"
+  },
+  "saqqaraWide": {
+    "file": "saqqaraWide.jpg",
+    "credit": "Dmitrii Zhodzishskii / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/Xyqoo7jSKvk"
+  },
+  "felucca": {
+    "file": "felucca.jpg",
+    "credit": "Gijs Jakobs / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/LmqBEnyBOTM"
+  },
+  "cuisine": {
+    "file": "cuisine.jpg",
+    "credit": "Alexandra Tran / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/jj563epOwdw"
+  },
+  "gizaDusk": {
+    "file": "gizaDusk.jpg",
+    "credit": "Andreea Munteanu / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/EAVwlrs7Rr8"
+  },
+  "memphisGarden": {
+    "file": "memphisGarden.jpg",
+    "credit": "Lisette Harzing / Unsplash",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/FPC8KLvh-lU"
+  }
+}
