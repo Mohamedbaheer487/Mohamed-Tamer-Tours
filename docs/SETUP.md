@@ -4,7 +4,7 @@ Everything below uses **free plans**. Nothing here costs money unless you choose
 
 ## 1. Supabase (database, private CRM login) — DONE except your login
 
-Project **Mohamedtamer** (EU, Ireland) is set up: tables, row-level security, the public form
+Project **MohamedTamer-webstudio** (EU, Ireland) is set up: tables, row-level security, the public form
 function and rate limiting are live (`supabase/migrations/`). The website already knows the
 project's public URL and publishable key (`src/lib/supabase/env.ts`).
 

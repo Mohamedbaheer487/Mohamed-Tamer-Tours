@@ -54,8 +54,9 @@ create table if not exists public.inquiry_notes (
   created_at timestamptz not null default now()
 );
 create index if not exists notes_inquiry_idx on public.inquiry_notes (inquiry_id, created_at);
+create index if not exists notes_author_idx on public.inquiry_notes (author);
 
-create or replace function public.touch_updated_at() returns trigger language plpgsql as $$
+create or replace function public.touch_updated_at() returns trigger language plpgsql set search_path = public as $$
 begin new.updated_at = now(); return new; end; $$;
 drop trigger if exists inquiries_touch on public.inquiries;
 create trigger inquiries_touch before update on public.inquiries for each row execute function public.touch_updated_at();
@@ -67,15 +68,15 @@ alter table public.inquiries enable row level security;
 alter table public.inquiry_notes enable row level security;
 
 drop policy if exists "admins read self" on public.admins;
-create policy "admins read self" on public.admins for select to authenticated using (user_id = auth.uid());
+create policy "admins read self" on public.admins for select to authenticated using (user_id = (select auth.uid()));
 
 drop policy if exists "admins read inquiries" on public.inquiries;
-create policy "admins read inquiries" on public.inquiries for select to authenticated using (public.is_admin());
+create policy "admins read inquiries" on public.inquiries for select to authenticated using ((select public.is_admin()));
 drop policy if exists "admins update inquiries" on public.inquiries;
-create policy "admins update inquiries" on public.inquiries for update to authenticated using (public.is_admin()) with check (public.is_admin());
+create policy "admins update inquiries" on public.inquiries for update to authenticated using ((select public.is_admin())) with check ((select public.is_admin()));
 
 drop policy if exists "admins manage notes" on public.inquiry_notes;
-create policy "admins manage notes" on public.inquiry_notes for all to authenticated using (public.is_admin()) with check (public.is_admin());
+create policy "admins manage notes" on public.inquiry_notes for all to authenticated using ((select public.is_admin())) with check ((select public.is_admin()));
 
 -- Only status may be changed from the dashboard; the customer's original
 -- submission is never overwritten.
