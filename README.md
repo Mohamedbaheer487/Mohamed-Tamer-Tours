@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Personal Website
 
-## Getting Started
+Built with [Next.js](https://nextjs.org) (App Router), TypeScript and Tailwind CSS.
 
-First, run the development server:
+## Requirements
+
+- Node.js 20.9 or newer (22 recommended, see `.nvmrc`)
+- npm
+
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+cp .env.example .env.local   # optional
+npm run dev                  # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Scripts
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Command             | What it does                          |
+| ------------------- | ------------------------------------- |
+| `npm run dev`       | Start the development server          |
+| `npm run build`     | Create a production build             |
+| `npm run start`     | Run the production build              |
+| `npm run lint`      | Lint the code with ESLint             |
+| `npm run typecheck` | Check TypeScript types                |
+| `npm run check`     | Lint, typecheck and build in one step |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project structure
 
-## Learn More
+```
+src/
+  app/                 Routes, layouts, metadata (one folder per page)
+  components/
+    ui/                Reusable primitives (buttons, cards…)
+    layout/            Header, footer, navigation
+    sections/          Page sections (hero, about…)
+  config/site.ts       Site name, description, URL
+  hooks/               Custom React hooks
+  lib/                 Helpers and utilities
+  types/               Shared TypeScript types
+public/                Static files (images, icons, 3D models)
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Workflow
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Work on a branch, commit, push to GitHub.
+2. Open a pull request and merge into `main`.
+3. Always `git pull` before starting new work so local, GitHub and any connected tool stay in sync.
