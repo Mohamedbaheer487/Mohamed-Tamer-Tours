@@ -31,7 +31,7 @@ export function NotConfigured() {
   return (
     <div className="border border-sand bg-ivory p-8">
       <h1 className="font-serif text-2xl">Database not connected</h1>
-      <p className="mt-3 text-sm text-stone">Add NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY and SUPABASE_SERVICE_ROLE_KEY to the environment, run the SQL in supabase/migrations, then reload.</p>
+      <p className="mt-3 text-sm text-stone">Check the Supabase project settings in src/lib/supabase/env.ts and the SQL in supabase/migrations.</p>
     </div>
   );
 }

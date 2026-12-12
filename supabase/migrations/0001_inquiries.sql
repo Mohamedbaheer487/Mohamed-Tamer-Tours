@@ -10,8 +10,8 @@ create table if not exists public.admins (
 );
 
 create or replace function public.is_admin()
-returns boolean language sql stable security definer set search_path = public as $$
-  select exists (select 1 from public.admins where user_id = auth.uid());
+returns boolean language sql stable security invoker set search_path = public as $$
+  select exists (select 1 from public.admins where user_id = (select auth.uid()));
 $$;
 
 create table if not exists public.inquiries (
@@ -60,8 +60,8 @@ begin new.updated_at = now(); return new; end; $$;
 drop trigger if exists inquiries_touch on public.inquiries;
 create trigger inquiries_touch before update on public.inquiries for each row execute function public.touch_updated_at();
 
--- Row-level security: public visitors have NO access. New inquiries are
--- inserted by the website's server with the service-role key (bypasses RLS).
+-- Row-level security: public visitors have NO table access. New inquiries
+-- arrive only through public.submit_inquiry() (see 0002).
 alter table public.admins enable row level security;
 alter table public.inquiries enable row level security;
 alter table public.inquiry_notes enable row level security;
@@ -84,3 +84,5 @@ grant update (status) on public.inquiries to authenticated;
 revoke all on public.inquiries from anon;
 revoke all on public.inquiry_notes from anon;
 revoke all on public.admins from anon;
+revoke execute on function public.is_admin() from public, anon;
+grant execute on function public.is_admin() to authenticated;

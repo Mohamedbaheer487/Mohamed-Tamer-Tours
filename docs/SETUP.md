@@ -2,18 +2,18 @@
 
 Everything below uses **free plans**. Nothing here costs money unless you choose to upgrade later.
 
-## 1. Supabase (database, private CRM login)
+## 1. Supabase (database, private CRM login) — DONE except your login
 
-1. Create a free account at supabase.com and a new project (region: Frankfurt/EU is closest to Europe and Egypt).
-2. **SQL Editor → New query** → paste the whole file `supabase/migrations/0001_inquiries.sql` → **Run**.
-3. **Authentication → Users → Add user**: your email + a strong password (this is your dashboard login). Turn off public sign-ups in **Authentication → Providers → Email** ("Allow new users to sign up" = off).
-4. Make that user an admin: **SQL Editor** →
-   ```sql
-   insert into public.admins (user_id)
-   select id from auth.users where email = 'YOUR-LOGIN-EMAIL';
-   ```
-5. **Project Settings → API**: copy the *Project URL*, the *anon public* key and the *service_role* key (keep this one secret).
-6. Backups: the free plan keeps daily backups for a limited time. Also use **Export CSV** in the dashboard regularly.
+Project **Mohamedtamer** (EU, Ireland) is set up: tables, row-level security, the public form
+function and rate limiting are live (`supabase/migrations/`). The website already knows the
+project's public URL and publishable key (`src/lib/supabase/env.ts`).
+
+What you still do (2 minutes):
+1. Supabase → **Authentication → Users → Add user → Create new user**:
+   email `mt3408121@gmail.com`, a strong password, tick **Auto Confirm User**.
+   This account automatically becomes the dashboard admin. No other account can.
+2. **Authentication → Sign In / Providers → Email**: turn **off** "Allow new users to sign up".
+3. Backups: the free plan keeps daily backups for a limited time. Use **Export CSV** in the dashboard regularly too.
 
 ## 2. Resend (email alert for each new inquiry)
 
@@ -29,9 +29,6 @@ Everything below uses **free plans**. Nothing here costs money unless you choose
    | Name | Value |
    | --- | --- |
    | `NEXT_PUBLIC_SITE_URL` | your site URL, e.g. `https://mohamed-tamer-tours.vercel.app` |
-   | `NEXT_PUBLIC_SUPABASE_URL` | Supabase Project URL |
-   | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase anon key |
-   | `SUPABASE_SERVICE_ROLE_KEY` | Supabase service_role key (secret) |
    | `RESEND_API_KEY` | Resend API key (secret) |
    | `NOTIFY_EMAIL` | `mt3408121@gmail.com` |
 

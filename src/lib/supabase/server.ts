@@ -17,9 +17,7 @@ export async function createSessionClient() {
   });
 }
 
-/** Privileged client: server-only, used solely to insert public inquiries. */
-export function createServiceClient() {
-  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
-  if (!supabaseUrl || !key) return null;
-  return createClient(supabaseUrl, key, { auth: { persistSession: false, autoRefreshToken: false } });
+/** Stateless public client (no cookies) used by the inquiry form's server action. */
+export function createPublicClient() {
+  return createClient(supabaseUrl, supabaseAnonKey, { auth: { persistSession: false, autoRefreshToken: false } });
 }
